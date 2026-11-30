@@ -6,7 +6,7 @@
         "collection": [
           {
             "title": "CSAF feed (TLP:WHITE)",
-            "href": "https://secvisogram.github.io/csaf-files/.well-known/csaf/white/csaf-feed-tlp-white.json",
+            "href": "https://secvisogram.github.io/.well-known/csaf/white/csaf-feed-tlp-white.json",
             "categories": {
               "category": [
                 {
