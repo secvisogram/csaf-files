@@ -19,7 +19,7 @@ jobs:
 
     steps:
       - name: Check, Sign and Publish CSAF advisories
-        uses: csaf-tools/csaf-action@v0.4.0
+        uses: csaf-tools/csaf-action@v0.5.0
         with:
           publisher_name: "Secvisogram Team"
           publisher_namespace: "https://github.com/secvisogram/csaf-files"
@@ -27,6 +27,7 @@ jobs:
           publisher_contact_details: "The Secvisogram Team can be reached via GitHub Issues at https://github.com/secvisogram/secvisogram/issues."
           publisher_category: "vendor"
           source_csaf_documents: advisories/
+          canonical_url_prefix: "https://secvisogram.github.io"
           openpgp_secret_key: ${{ secrets.PGP_SIGNING_KEY }}
           openpgp_public_key: ${{ secrets.PGP_PUBLIC_KEY }}
           openpgp_passphrase: ${{ secrets.PGP_SIGNING_KEY_PASSPHRASE }}
